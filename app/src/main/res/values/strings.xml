@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">tvs2.0</string>
+    <string name="share_label">Navigate on TVS Raider (tvs2.0)</string>
+    <string name="notification_listener_label">tvs2.0 Google Maps Bridge</string>
+</resources>
